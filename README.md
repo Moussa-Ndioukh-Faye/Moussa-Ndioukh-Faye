@@ -98,11 +98,11 @@
 ## Activité récente
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/Moussa-Ndioukh-Faye/Nio_Far/pull/3) in [Moussa-Ndioukh-Faye/Nio_Far](https://github.com/Moussa-Ndioukh-Faye/Nio_Far)
-2. 💪 Opened PR [#3](https://github.com/Moussa-Ndioukh-Faye/Nio_Far/pull/3) in [Moussa-Ndioukh-Faye/Nio_Far](https://github.com/Moussa-Ndioukh-Faye/Nio_Far)
-3. 🗣 Commented on [#2](https://github.com/Moussa-Ndioukh-Faye/Nio_Far/pull/2#issuecomment-7148265273) in [Moussa-Ndioukh-Faye/Nio_Far](https://github.com/Moussa-Ndioukh-Faye/Nio_Far)
-4. 🎉 Merged PR [#2](https://github.com/Moussa-Ndioukh-Faye/Nio_Far/pull/2) in [Moussa-Ndioukh-Faye/Nio_Far](https://github.com/Moussa-Ndioukh-Faye/Nio_Far)
-5. 💪 Opened PR [#2](https://github.com/Moussa-Ndioukh-Faye/Nio_Far/pull/2) in [Moussa-Ndioukh-Faye/Nio_Far](https://github.com/Moussa-Ndioukh-Faye/Nio_Far)
+1. Merged PR [#3](https://github.com/Moussa-Ndioukh-Faye/Nio_Far/pull/3) in [Moussa-Ndioukh-Faye/Nio_Far](https://github.com/Moussa-Ndioukh-Faye/Nio_Far)
+2. Opened PR [#3](https://github.com/Moussa-Ndioukh-Faye/Nio_Far/pull/3) in [Moussa-Ndioukh-Faye/Nio_Far](https://github.com/Moussa-Ndioukh-Faye/Nio_Far)
+3. Commented on [#2](https://github.com/Moussa-Ndioukh-Faye/Nio_Far/pull/2#issuecomment-7148265273) in [Moussa-Ndioukh-Faye/Nio_Far](https://github.com/Moussa-Ndioukh-Faye/Nio_Far)
+4. Merged PR [#2](https://github.com/Moussa-Ndioukh-Faye/Nio_Far/pull/2) in [Moussa-Ndioukh-Faye/Nio_Far](https://github.com/Moussa-Ndioukh-Faye/Nio_Far)
+5. Opened PR [#2](https://github.com/Moussa-Ndioukh-Faye/Nio_Far/pull/2) in [Moussa-Ndioukh-Faye/Nio_Far](https://github.com/Moussa-Ndioukh-Faye/Nio_Far)
 <!--END_SECTION:activity-->
 
 <p align="center"><i>« Dalal ak diam » — bienvenue sur mon GitHub</i></p>
