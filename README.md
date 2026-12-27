@@ -98,11 +98,11 @@
 ## Activité récente
 
 <!--START_SECTION:activity-->
-1. ℹLabeled PR [#55](https://github.com/Moussa-Ndioukh-Faye/TerangaOS/pull/55) in [Moussa-Ndioukh-Faye/TerangaOS](https://github.com/Moussa-Ndioukh-Faye/TerangaOS)
-2. ℹLabeled PR [#55](https://github.com/Moussa-Ndioukh-Faye/TerangaOS/pull/55) in [Moussa-Ndioukh-Faye/TerangaOS](https://github.com/Moussa-Ndioukh-Faye/TerangaOS)
-3. Opened PR [#55](https://github.com/Moussa-Ndioukh-Faye/TerangaOS/pull/55) in [Moussa-Ndioukh-Faye/TerangaOS](https://github.com/Moussa-Ndioukh-Faye/TerangaOS)
-4. Merged PR [#54](https://github.com/Moussa-Ndioukh-Faye/TerangaOS/pull/54) in [Moussa-Ndioukh-Faye/TerangaOS](https://github.com/Moussa-Ndioukh-Faye/TerangaOS)
-5. Opened PR [#54](https://github.com/Moussa-Ndioukh-Faye/TerangaOS/pull/54) in [Moussa-Ndioukh-Faye/TerangaOS](https://github.com/Moussa-Ndioukh-Faye/TerangaOS)
+1. 🎉 Merged PR [#59](https://github.com/Moussa-Ndioukh-Faye/TerangaOS/pull/59) in [Moussa-Ndioukh-Faye/TerangaOS](https://github.com/Moussa-Ndioukh-Faye/TerangaOS)
+2. 💪 Opened PR [#59](https://github.com/Moussa-Ndioukh-Faye/TerangaOS/pull/59) in [Moussa-Ndioukh-Faye/TerangaOS](https://github.com/Moussa-Ndioukh-Faye/TerangaOS)
+3. 🎉 Merged PR [#58](https://github.com/Moussa-Ndioukh-Faye/TerangaOS/pull/58) in [Moussa-Ndioukh-Faye/TerangaOS](https://github.com/Moussa-Ndioukh-Faye/TerangaOS)
+4. 💪 Opened PR [#58](https://github.com/Moussa-Ndioukh-Faye/TerangaOS/pull/58) in [Moussa-Ndioukh-Faye/TerangaOS](https://github.com/Moussa-Ndioukh-Faye/TerangaOS)
+5. 🎉 Merged PR [#57](https://github.com/Moussa-Ndioukh-Faye/TerangaOS/pull/57) in [Moussa-Ndioukh-Faye/TerangaOS](https://github.com/Moussa-Ndioukh-Faye/TerangaOS)
 <!--END_SECTION:activity-->
 
 <p align="center"><i>« Dalal ak diam » — bienvenue sur mon GitHub</i></p>
